@@ -88,7 +88,7 @@ campo-minado-python/
 
 ### Sobre as duas versões
 
-O projeto passou por uma segunda iteração antes da entrega final. A pasta [`primeira-versao`](./primeira-versao/) preserva a versão inicial, funcionalmente muito próxima da versão final — a diferença está sobretudo na qualidade da documentação interna (docstrings explicando cada função e sua conexão com os requisitos do trabalho) e em pequenos refinamentos de código (ex.: `verificar_vitoria` usando `linha.count('-')` em vez de um laço manual). Os arquivos na raiz do repositório representam a **versão final**, entregue e apresentada.
+O projeto passou por uma segunda iteração antes da entrega final. A pasta [`primeira-versao`](https://github.com/DiegoBessas/campo-minado-python/tree/main/campo-minado-python/primeira-versao) preserva a versão inicial, funcionalmente muito próxima da versão final — a diferença está sobretudo na qualidade da documentação interna (docstrings explicando cada função e sua conexão com os requisitos do trabalho) e em pequenos refinamentos de código (ex.: `verificar_vitoria` usando `linha.count('-')` em vez de um laço manual). Os arquivos na raiz do repositório representam a **versão final**, entregue e apresentada.
 
 > Nota de curiosidade: entre os arquivos de material bruto do trabalho havia indícios (um arquivo de bloqueio temporário do Word) de que a ideia original avaliada para o projeto foi um jogo de xadrez, antes da decisão final pelo Campo Minado.
 
