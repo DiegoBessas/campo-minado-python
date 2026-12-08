@@ -6,7 +6,7 @@ Este projeto foi desenvolvido como o **Trabalho Final** da disciplina de **Algor
 
 ## Sobre o trabalho
 
-O enunciado do trabalho (disponível em [`documentacao/enunciado-trabalho-final.pdf`]([./documentacao/enunciado-trabalho-final.pdf](https://github.com/DiegoBessas/campo-minado-python/blob/main/campo-minado-python/documentacao/enunciado-trabalho-final.pdf))) pedia um programa com aplicação no mundo real, atendendo no mínimo aos seguintes requisitos:
+O enunciado do trabalho (disponível em [`documentacao/enunciado-trabalho-final.pdf`](https://github.com/DiegoBessas/campo-minado-python/blob/main/campo-minado-python/documentacao/enunciado-trabalho-final.pdf) pedia um programa com aplicação no mundo real, atendendo no mínimo aos seguintes requisitos:
 
 - Armazenamento de dados em arquivo
 - Uso de 1 ou mais estruturas de dados compostas (listas, dicionários, sets etc.)
